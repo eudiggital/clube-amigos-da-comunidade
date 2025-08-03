@@ -2,370 +2,81 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Clube Amigos da Comunidade</title>
     <meta name="description" content="Cuidando da sua saúde e apoiando nossa comunidade. Acesse consultas, exames e medicamentos com preços reduzidos, sem burocracia.">
     <meta name="author" content="Clube Amigos da Comunidade">
+
     <meta property="og:title" content="Clube Amigos da Comunidade">
-    <meta property="og:description" content="Cuidando da sua saúde e apoiando nossa comunidade. Acesse consultas, exames e medicamentos com preços reduzidos, sem burocracia.">
+    <meta property="og:description" content="Cuidando da sua saúde e apoiando nossa comunidade.">
     <meta property="og:type" content="website">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon_io/favicon-16x16.png">
+    
     <script src="https://cdn.tailwindcss.com"></script>
-    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
-    <style>
-        @keyframes float {
-            0%, 100% { transform: translateY(0px); }
-            50% { transform: translateY(-10px); }
-        }
-        @keyframes pulse-glow {
-            0%, 100% { filter: drop-shadow(0 0 15px rgba(34, 205, 214, 0.4)); }
-            50% { filter: drop-shadow(0 0 25px rgba(34, 205, 214, 0.7)); }
-        }
-        @keyframes ripple {
-            to { transform: scale(2); opacity: 0; }
-        }
-        @keyframes fade-in {
-            0% { opacity: 0; transform: translateY(20px); }
-            100% { opacity: 1; transform: translateY(0); }
-        }
-        @keyframes slide-up {
-            0% { opacity: 0; transform: translateY(30px) scale(0.95); }
-            100% { opacity: 1; transform: translateY(0) scale(1); }
-        }
-        .floating-logo {
-            animation: float 3s ease-in-out infinite;
-        }
-        .pulse-glow {
-            animation: pulse-glow 2s ease-in-out infinite;
-        }
-        .button-shimmer {
-            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
-            transform: translateX(-100%);
-            transition: transform 1s ease-out;
-        }
-        .link-bio-button:hover .button-shimmer {
-            transform: translateX(100%);
-        }
-        .button-glow {
-            opacity: 0;
-            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
-            transition: opacity 0.3s ease;
-        }
-        .link-bio-button:hover .button-glow {
-            opacity: 1;
-        }
-        .link-bio-button:hover .button-icon {
-            transform: scale(1.1) rotate(3deg);
-        }
-        .glass-card {
-            backdrop-filter: blur(20px);
-            background: rgba(255, 255, 255, 0.25);
-            border: 1px solid rgba(255, 255, 255, 0.3);
-        }
-        .gradient-overlay {
-            background: linear-gradient(135deg, rgba(1, 96, 114, 0.95), rgba(34, 205, 214, 0.9));
-        }
-        .gradient-button-primary {
-            background: linear-gradient(135deg, #016072, #017080);
-        }
-        .gradient-button-secondary {
-            background: linear-gradient(135deg, #22cdd6, #25d4dd);
-        }
-        @media (max-width: 640px) {
-            .main-container {
-                background-attachment: scroll;
-            }
-        }
-        @media (prefers-reduced-motion: reduce) {
-            * {
-                animation-duration: 0.01ms !important;
-                animation-iteration-count: 1 !important;
-                transition-duration: 0.01ms !important;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body class="font-sans overflow-x-hidden">
-    <!-- Main Container -->
-    <div class="main-container relative min-h-screen w-full flex items-center justify-center p-4 md:p-8 bg-cover bg-center bg-fixed" style="background-image: url('assets/images/sertao-background.jpg')">
-        <!-- Gradient Overlay -->
+
+    <main class="main-container relative w-full flex-grow flex items-center justify-center p-4 md:p-8 bg-cover bg-center bg-fixed">
         <div class="gradient-overlay absolute inset-0 z-0"></div>
         
-        <!-- Content Wrapper -->
         <div class="content-wrapper relative z-10 w-full max-w-md mx-auto">
             <div class="container px-4">
-                <!-- Header -->
-                <div class="header text-center mb-8 md:mb-12 animate-slide-up">
-                    <div class="logo-container floating-logo mb-6">
-                        <img src="assets/images/logo.png" alt="Clube Amigos da Comunidade" class="logo-img mx-auto w-44 md:w-48 pulse-glow">
+                
+                <header class="header text-center mb-8 md:mb-12">
+                    <div class="logo-container floating-logo mb-14">
+                        <a href="https://www.instagram.com/clubeamigosdacomunidade/" target="_blank" rel="noopener noreferrer" aria-label="Visite nosso Instagram">
+                           <img src="assets/imagens/logo.png" alt="Logo Clube Amigos da Comunidade" class="logo-img mx-auto w-72 md:w-64 pulse-glow">
+                        </a>
                     </div>
                     <div class="header-content">
-                        <h1 class="main-title text-white text-3xl md:text-4xl font-bold mb-2 text-shadow">Clube Amigos da Comunidade</h1>
+                        <h1 class="main-title text-white text-lg md:text-xl font-bold mb-2 text-shadow">Benefícios em saúde para você e sua família.</h1>
                     </div>
-                </div>
+                </header>
                 
-                <!-- Buttons Container -->
-                <div class="buttons-container flex flex-col gap-4 md:gap-5 animate-fade-in">
-                    <!-- WhatsApp Button -->
-                    <div class="button-wrapper button-1 animate-slide-up">
-                        <button class="link-bio-button w-full min-h-[4.5rem] rounded-2xl text-lg font-bold text-white gradient-button-secondary shadow-lg border border-white/20 backdrop-blur-sm flex items-center justify-center gap-3 relative overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-cyan-500/30 active:translate-y-0 active:scale-95" onclick="openWhatsApp()">
-                            <div class="button-shimmer absolute inset-0"></div>
-                            <i data-lucide="message-circle" class="button-icon w-5 h-5 transition-all duration-300"></i>
+                <div class="buttons-container flex flex-col gap-4 md:gap-5">
+                    <div class="button-wrapper">
+                        <button id="whatsapp-btn" class="link-bio-button w-full min-h-[4.5rem] rounded-2xl text-lg font-bold text-white gradient-button-secondary shadow-lg border border-white/20 backdrop-blur-sm flex items-center justify-start px-6 gap-4 relative overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-cyan-500/30 active:translate-y-0 active:scale-95">
+                            <i data-lucide="message-circle" class="button-icon w-6 h-6 transition-all duration-300 flex-shrink-0"></i>
                             <span class="button-text flex-1 text-center">Entre em Contato no WhatsApp</span>
-                            <div class="button-glow absolute inset-0 rounded-2xl"></div>
                         </button>
                     </div>
                     
-                    <!-- Website Button -->
-                    <div class="button-wrapper button-2 animate-slide-up">
-                        <button class="link-bio-button w-full min-h-[4.5rem] rounded-2xl text-lg font-bold text-white gradient-button-primary shadow-lg border border-white/20 backdrop-blur-sm flex items-center justify-center gap-3 relative overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-cyan-500/30 active:translate-y-0 active:scale-95" onclick="openWebsite()">
-                            <div class="button-shimmer absolute inset-0"></div>
-                            <i data-lucide="globe" class="button-icon w-5 h-5 transition-all duration-300"></i>
+                    <div class="button-wrapper">
+                        <button id="website-btn" class="link-bio-button w-full min-h-[4.5rem] rounded-2xl text-lg font-bold text-white gradient-button-primary shadow-lg border border-white/20 backdrop-blur-sm flex items-center justify-start px-6 gap-4 relative overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-cyan-500/30 active:translate-y-0 active:scale-95">
+                            <i data-lucide="globe" class="button-icon w-6 h-6 transition-all duration-300 flex-shrink-0"></i>
                             <span class="button-text flex-1 text-center">Conheça Nosso Site</span>
-                            <div class="button-glow absolute inset-0 rounded-2xl"></div>
                         </button>
                     </div>
                     
-                    <!-- Location Button with Map -->
-                    <div class="button-wrapper button-3 animate-slide-up">
-                        <button class="link-bio-button w-full min-h-[4.5rem] rounded-2xl text-lg font-bold text-white gradient-button-primary shadow-lg border border-white/20 backdrop-blur-sm flex items-center justify-center gap-3 relative overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-cyan-500/30 active:translate-y-0 active:scale-95" onclick="toggleMap()">
-                            <div class="button-shimmer absolute inset-0"></div>
-                            <i data-lucide="map-pin" class="button-icon w-5 h-5 transition-all duration-300"></i>
+                    <div class="button-wrapper">
+                        <button id="location-btn" class="link-bio-button w-full min-h-[4.5rem] rounded-2xl text-lg font-bold text-white gradient-button-primary shadow-lg border border-white/20 backdrop-blur-sm flex items-center justify-start px-6 gap-4 relative overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-cyan-500/30 active:translate-y-0 active:scale-95">
+                            <i data-lucide="map-pin" class="button-icon w-6 h-6 transition-all duration-300 flex-shrink-0"></i>
                             <span class="button-text flex-1 text-center">Nossa Localização</span>
-                            <div class="button-glow absolute inset-0 rounded-2xl"></div>
                         </button>
-                        
-                        <!-- Mini Map (Hidden by default) -->
-                        <div id="mini-map" class="mini-map glass-card mt-4 rounded-2xl shadow-xl overflow-hidden hidden animate-fade-in">
-                            <div class="map-header px-4 py-3 gradient-button-primary text-white flex justify-between items-center">
-                                <h3 class="text-base font-semibold m-0">Nossa Localização</h3>
-                                <button onclick="toggleMap()" class="map-close bg-transparent border-none text-white p-1 rounded transition-all duration-300 hover:bg-white/20 hover:scale-110 flex items-center justify-center">
-                                    <i data-lucide="x" class="w-4 h-4"></i>
-                                </button>
-                            </div>
-                            <div class="map-container p-4">
-                                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.123!2d-38.5!3d-9.5!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zOcKwMzAnMDAuMCJTIDM4wrAzMCcwMC4wIlc!5e0!3m2!1spt-BR!2sbr!4v1629123456789!5m2!1spt-BR!2sbr" 
-                                        width="100%" 
-                                        height="200" 
-                                        style="border:0; border-radius: 12px;" 
-                                        allowfullscreen="" 
-                                        loading="lazy" 
-                                        referrerpolicy="no-referrer-when-downgrade">
-                                </iframe>
-                            </div>
-                            <div class="map-actions px-4 py-3 bg-white/95">
-                                <button onclick="openInMaps()" class="map-button w-full py-3 gradient-button-primary text-white border-none rounded-lg font-medium transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md flex items-center justify-center gap-2">
-                                    <i data-lucide="external-link" class="w-4 h-4"></i>
-                                    Abrir no Google Maps
-                                </button>
-                            </div>
-                        </div>
                     </div>
                 </div>
+
             </div>
         </div>
-    </div>
+    </main>
 
-    <script>
-        // Initialize Lucide icons when page loads
-        document.addEventListener('DOMContentLoaded', function() {
-            lucide.createIcons();
-            setupButtonAnimations();
-            setupIntersectionObserver();
-            
-            // Add animation classes to elements
-            document.querySelectorAll('.animate-slide-up').forEach(el => {
-                el.style.opacity = '0';
-                el.style.transform = 'translateY(30px) scale(0.95)';
-                el.style.animation = 'slide-up 0.8s ease-out forwards';
-            });
-            
-            document.querySelector('.animate-fade-in').style.opacity = '0';
-            document.querySelector('.animate-fade-in').style.animation = 'fade-in 0.6s ease-out forwards';
-            document.querySelector('.animate-fade-in').style.animationDelay = '0.4s';
-            
-            // Set individual button delays
-            document.querySelector('.button-1').style.animationDelay = '0.6s';
-            document.querySelector('.button-2').style.animationDelay = '0.8s';
-            document.querySelector('.button-3').style.animationDelay = '1s';
-        });
+    <footer class="footer text-center py-4 relative z-10">
+         <p class="footer-credit flex justify-center items-center gap-2 flex-wrap">
+             Desenvolvido por
+             <a href="https://www.instagram.com/eudiggit4l/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1">
+                 Eu Diggital 
+                 <img src="assets/imagens/LOGO_REDONDA_EUDIGITAL.png" alt="Logo Eu.Diggital" class="w-5 h-5 rounded-full">
+             </a>
+         </p>
+    </footer>
 
-        // Button click functions
-        function openWhatsApp() {
-            const phoneNumber = '5511999999999'; // Replace with real number
-            const url = `https://wa.me/${phoneNumber}`;
-            window.open(url, '_blank', 'noopener,noreferrer');
-            showFeedback('WhatsApp será aberto em uma nova aba! 📱');
-        }
-
-        function openWebsite() {
-            const url = 'https://clubeamigosdacomunidade.com.br'; // Replace with real URL
-            window.open(url, '_blank', 'noopener,noreferrer');
-            showFeedback('Site será aberto em uma nova aba! 🌐');
-        }
-
-        function toggleMap() {
-            const miniMap = document.getElementById('mini-map');
-            const isVisible = miniMap.style.display !== 'none';
-            
-            if (isVisible) {
-                miniMap.style.display = 'none';
-                showFeedback('Mapa fechado!  📍');
-            } else {
-                miniMap.style.display = 'block';
-                showFeedback('Mapa carregado!  🗺️');
-            }
-        }
-
-        function openInMaps() {
-            const mapsUrl = 'https://maps.google.com/'; // Replace with real location
-            window.open(mapsUrl, '_blank', 'noopener,noreferrer');
-            showFeedback('Redirecionando para o Google Maps!  📍');
-        }
-
-        // Enhanced button animations
-        function setupButtonAnimations() {
-            const buttons = document.querySelectorAll('.link-bio-button');
-            
-            buttons.forEach(button => {
-                // Add ripple effect on click
-                button.addEventListener('click', function(e) {
-                    const ripple = document.createElement('div');
-                    ripple.classList.add('ripple');
-                    
-                    const rect = button.getBoundingClientRect();
-                    const size = Math.max(rect.width, rect.height);
-                    const x = e.clientX - rect.left - size / 2;
-                    const y = e.clientY - rect.top - size / 2;
-                    
-                    ripple.style.cssText = `
-                        position: absolute;
-                        width: ${size}px;
-                        height: ${size}px;
-                        left: ${x}px;
-                        top: ${y}px;
-                        border-radius: 50%;
-                        background: rgba(255, 255, 255, 0.3);
-                        transform: scale(0);
-                        animation: ripple 0.6s ease-out;
-                        pointer-events: none;
-                    `;
-                    
-                    button.appendChild(ripple);
-                    
-                    setTimeout(() => {
-                        ripple.remove();
-                    }, 600);
-                });
-                
-                // Add hover sound effect simulation
-                button.addEventListener('mouseenter', function() {
-                    this.style.setProperty('--hover-intensity', '1.1');
-                });
-                
-                button.addEventListener('mouseleave', function() {
-                    this.style.setProperty('--hover-intensity', '1');
-                });
-            });
-        }
-
-        // Intersection Observer for scroll animations
-        function setupIntersectionObserver() {
-            const observerOptions = {
-                threshold: 0.1,
-                rootMargin: '0px 0px -50px 0px'
-            };
-            
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('animate-in');
-                    }
-                });
-            }, observerOptions);
-            
-            // Observe elements for animation
-            const animatedElements = document.querySelectorAll('.button-wrapper, .header');
-            animatedElements.forEach(el => observer.observe(el));
-        }
-
-        // Feedback system
-        function showFeedback(message) {
-            // Remove existing feedback
-            const existingFeedback = document.querySelector('.feedback-toast');
-            if (existingFeedback) {
-                existingFeedback.remove();
-            }
-            
-            // Create feedback element
-            const feedback = document.createElement('div');
-            feedback.className = 'feedback-toast';
-            feedback.textContent = message;
-            feedback.style.cssText = `
-                position: fixed;
-                top: 2rem;
-                left: 50%;
-                transform: translateX(-50%) translateY(-100px);
-                background: rgba(0, 0, 0, 0.8);
-                color: white;
-                padding: 0.75rem 1.5rem;
-                border-radius: 2rem;
-                font-size: 0.875rem;
-                font-weight: 500;
-                z-index: 1000;
-                backdrop-filter: blur(10px);
-                border: 1px solid rgba(255, 255, 255, 0.2);
-                transition: all 0.3s ease;
-                box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
-            `;
-            
-            document.body.appendChild(feedback);
-            
-            // Animate in
-            setTimeout(() => {
-                feedback.style.transform = 'translateX(-50%) translateY(0)';
-            }, 10);
-            
-            // Animate out
-            setTimeout(() => {
-                feedback.style.transform = 'translateX(-50%) translateY(-100px)';
-                feedback.style.opacity = '0';
-                setTimeout(() => {
-                    feedback.remove();
-                }, 300);
-            }, 3000);
-        }
-
-        // Accessibility improvements
-        document.addEventListener('keydown', function(e) {
-            // Allow Enter key to trigger button clicks
-            if (e.key === 'Enter' && e.target.classList.contains('link-bio-button')) {
-                e.target.click();
-            }
-            
-            // Add focus indicators for keyboard navigation
-            if (e.key === 'Tab') {
-                document.body.classList.add('keyboard-navigation');
-            }
-        });
-
-        document.addEventListener('mousedown', function() {
-            document.body.classList.remove('keyboard-navigation');
-        });
-
-        // Add focus styles for accessibility
-        const accessibilityStyles = document.createElement('style');
-        accessibilityStyles.textContent = `
-            .keyboard-navigation .link-bio-button:focus {
-                outline: 2px solid #22cdd6;
-                outline-offset: 2px;
-            }
-            
-            .link-bio-button:focus-visible {
-                outline: 2px solid #22cdd6;
-                outline-offset: 2px;
-            }
-        `;
-        document.head.appendChild(accessibilityStyles);
-    </script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script src="js/script.js"></script>
+    
 </body>
 </html>
