@@ -1,58 +1,87 @@
-# Clube Amigos da Comunidade - Página de Links (Link Bio)
+<div align="center">
+  <img src="assets/imagens/logo.png" alt="Logo Clube Amigos da Comunidade" width="300px">
+  <br>
+  <h1><b>Clube Amigos da Comunidade</b></h1>
+  <p>Uma página de links moderna e responsiva para centralizar os canais de contato mais importantes.</p>
+  
+  <a href="https://clube-amigos-da-comunidade.vercel.app/">
+    <img src="https://img.shields.io/badge/Status-Online-brightgreen?style=for-the-badge" alt="Status do Projeto">
+  </a>
+  <img src="https://img.shields.io/badge/Versão-1.0.0-blue?style=for-the-badge" alt="Versão">
+  <img src="https://img.shields.io/badge/Licença-MIT-lightgrey?style=for-the-badge" alt="Licença">
 
-## 📖 Descrição
+</div>
 
-Esta é uma página de links (conhecida como "Link in Bio") para o **Clube Amigos da Comunidade**. O objetivo é centralizar os links mais importantes da organização, como contato via WhatsApp, site oficial e localização, em uma interface simples, rápida e visualmente agradável.
+---
 
-O site foi desenvolvido com foco em performance e design responsivo, oferecendo uma experiência de usuário fluida tanto em dispositivos móveis quanto em desktops.
+<div align="center">
 
-## ✨ Tecnologias Utilizadas
+**Acesse a versão ao vivo do projeto! 👇**
 
-O projeto foi construído utilizando tecnologias web modernas e bibliotecas de código aberto:
+### 🚀 [clube-amigos-da-comunidade.vercel.app](https://clube-amigos-da-comunidade.vercel.app/) 🚀
 
-* **HTML5:** Para a estrutura semântica da página.
-* **CSS3:** Para estilização, animações e design responsivo.
-* **JavaScript (ES6+):** Para interatividade, animações dinâmicas e manipulação de eventos.
-* **[TailwindCSS](https://tailwindcss.com/):** Framework CSS utilitário para agilizar a construção de layouts customizados (utilizado via CDN).
-* **[Lucide Icons](https://lucide.dev/):** Biblioteca de ícones SVG de código aberto e de alta qualidade (utilizada via CDN).
+</div>
+
+---
+
+## 🎯 Sobre o Projeto
+
+O **Clube Amigos da Comunidade** precisava de uma forma rápida e elegante para apresentar seus links mais importantes. Esta página de "Link in Bio" foi criada para ser a porta de entrada digital da organização, oferecendo acesso imediato ao WhatsApp, site oficial e localização com uma experiência de usuário fluida e agradável.
+
+## ✨ Tecnologias e Ferramentas
+
+Este projeto foi construído com as mais modernas tecnologias web para garantir performance e um design impecável.
+
+<div>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="TailwindCSS">
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
+</div>
+
+---
 
 ## 📂 Estrutura de Pastas
 
-O projeto está organizado da seguinte forma para garantir clareza e manutenibilidade:
+O projeto é organizado de forma clara e intuitiva para facilitar a manutenção e futuras atualizações.
 
-```
+```sh
 /clube-amigos-da-comunidade/
-├── assets/
-│   ├── favicon_io/     # Favicons para navegadores e dispositivos
-│   └── imagens/        # Imagens e logos utilizados na página
-├── css/
-│   └── style.css       # Folha de estilos com todas as regras de CSS
-├── js/
-│   └── script.js       # Código JavaScript para interatividade
-├── index.html          # Arquivo principal com a estrutura da página
-└── README.md           # Este arquivo de documentação
+├── 📁 assets/
+│   ├── 🖼️ favicon_io/
+│   └── 🖼️ imagens/
+├── 📁 css/
+│   └── 🎨 style.css
+├── 📁 js/
+│   └── 📜 script.js
+├── 📄 index.html
+└── 📄 README.md
 ```
 
-## 🚀 Como Executar o Projeto Localmente
+---
 
-Este projeto não requer um servidor ou dependências complexas para ser executado. Como todos os assets são relativos e as bibliotecas são carregadas via CDN, você pode executá-lo de duas maneiras:
+## 💻 Como Executar
 
-1.  **Abrindo o arquivo `index.html` diretamente no navegador:**
-    * Navegue até a pasta do projeto no seu computador.
-    * Dê um duplo clique no arquivo `index.html`.
-    * O site será aberto no seu navegador padrão.
+Para rodar este projeto em sua máquina local, siga os passos abaixo:
 
-2.  **Usando um servidor local (Recomendado):**
-    * Se você tiver o VS Code, pode usar a extensão **Live Server** para iniciar um servidor de desenvolvimento.
-    * Clique com o botão direito no arquivo `index.html` e selecione "Open with Live Server".
-    * Isso iniciará o site em um endereço como `http://127.0.0.1:5500`.
+1.  **Clone o repositório:**
+    ```sh
+    git clone [https://github.com/seu-usuario/clube-amigos-da-comunidade.git](https://github.com/seu-usuario/clube-amigos-da-comunidade.git)
+    ```
+    *(Lembre-se de substituir `seu-usuario` pelo seu nome de usuário no GitHub)*
+
+2.  **Abra o arquivo `index.html`:**
+    * Navegue até a pasta do projeto e abra o arquivo `index.html` no seu navegador de preferência.
+
+> **Dica Pro:** Use a extensão **Live Server** no VS Code para uma experiência de desenvolvimento ainda melhor, com recarregamento automático da página.
+
+---
 
 ## 🎨 Créditos
 
-* **Desenvolvimento:** O layout e código foram desenvolvidos e refatorados pela **Eu Diggital**.
-* **Imagens:**
-    * Logo principal: **Clube Amigos da Comunidade**.
-    * Logo do desenvolvedor: **Eu Diggital**.
-* **Bibliotecas e Ferramentas:**
-    * **TailwindCSS:** Pela agilidade no desenvolvimento do layout.
-    * **Lucide Icons:** Pelos ícones limpos e elegantes.
+Um projeto feito com dedicação e as melhores ferramentas.
+
+* **Desenvolvimento:** **Eu Diggital**
+* **Design e Identidade Visual:** **Clube Amigos da Comunidade**
+* **Hospedagem:** [**Vercel**](https://vercel.com/)
